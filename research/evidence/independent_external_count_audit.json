@@ -1,0 +1,15 @@
+{
+  "rows": 2916,
+  "unique_images": 243,
+  "unique_image_variant_seed": 2916,
+  "max_iou_count_discrepancy": 2.979165203420564e-8,
+  "max_dice_count_discrepancy": 2.9778265298041617e-8,
+  "paired_mean_effect": 0.03411243400288639,
+  "reported_effect": 0.03411243400288636,
+  "independent_bootstrap_1000_approx_percentiles": [
+    0.024861265091412017,
+    0.044389805666123765
+  ],
+  "random_generator": "LCG seed 20261204; independent approximate percentile check, not exact NumPy replay",
+  "scope": "Recomputed from saved external counts, not independent model inference"
+}
