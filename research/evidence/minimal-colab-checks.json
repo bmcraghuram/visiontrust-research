@@ -1,0 +1,16 @@
+{
+  "errors": 0,
+  "failures": 0,
+  "passed": 9,
+  "recorded_utc": "2026-12-04T18:26:52.448378+00:00",
+  "scope": "Synthetic software fixtures and notebook cell compilation only; no new local dataset processing, pretrained download or training; GPU training unexecuted",
+  "skipped": 0,
+  "source_sha256": {
+    "notebooks/VisionTrust_GPU_Research_Pipeline.ipynb": "06cc8aaad587756d680c4b5aea4d8ff36f5bb6204fbdb35316947d0a2a523709",
+    "requirements-colab-minimal.txt": "bd01c0e63d881479f49f10c465bf0109324af0d494ad92c0929e5fe13c7a4fc9",
+    "src/visiontrust/colab_minimal.py": "c10fded08c3111f84bd99c01da7f97c801f3fd14c77351c0f8ef53b0fba9c9e4",
+    "tests/test_colab_minimal.py": "84f24b079d90a560dc199905915c0a541a6102a66556aa5b3e0e28b87ba2b993"
+  },
+  "test_log": "test_metrics_empty_foreground_convention (test_colab_minimal.MinimalColabTests.test_metrics_empty_foreground_convention) ... ok\ntest_metrics_known_counts_ignore_ambiguous (test_colab_minimal.MinimalColabTests.test_metrics_known_counts_ignore_ambiguous) ... ok\ntest_notebook_code_compiles_and_outputs_are_empty (test_colab_minimal.MinimalColabTests.test_notebook_code_compiles_and_outputs_are_empty) ... ok\ntest_seed_changes_training_membership (test_colab_minimal.MinimalColabTests.test_seed_changes_training_membership) ... ok\ntest_split_rejects_overlap (test_colab_minimal.MinimalColabTests.test_split_rejects_overlap) ... ok\ntest_split_reproducible_and_official_test_reserved (test_colab_minimal.MinimalColabTests.test_split_reproducible_and_official_test_reserved) ... ok\ntest_test_images_rejected_by_training_dataset (test_colab_minimal.MinimalColabTests.test_test_images_rejected_by_training_dataset) ... ok\ntest_trimap_foreground_and_boundary (test_colab_minimal.MinimalColabTests.test_trimap_foreground_and_boundary) ... ok\ntest_unet_output_shape_without_weight_download (test_colab_minimal.MinimalColabTests.test_unet_output_shape_without_weight_download) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.192s\n\nOK\n",
+  "tests_run": 9
+}

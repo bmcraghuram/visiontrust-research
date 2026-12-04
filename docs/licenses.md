@@ -16,6 +16,8 @@ Official archive MD5 values and download locations were cross-checked against [t
 
 ## Pretrained weights: disabled
 
+Initial-infrastructure status: the original smoke configuration still rejects pretrained weights. The subsequent minimal Colab milestone explicitly selects torchvision `ResNet18_Weights.IMAGENET1K_V1` for its ResNet18 U-Net only, uses checksum-checked weights-only loading, records the downloaded artifact SHA-256, and performs no local weight download or training. See [minimal Colab notes](COLAB_MINIMAL.md) for scope and the weight/training-data license limitations. The historical initial-smoke statements below remain a record of that first release.
+
 No pretrained model or weight artifact is downloaded or used. The smoke model is a tiny randomly initialized convolutional network. [Torchvision source](https://github.com/pytorch/vision/blob/v0.24.1/LICENSE) uses BSD-3-Clause, but that source-code license alone does not clear pretrained weights or their training datasets. [Torchvision's model documentation](https://docs.pytorch.org/vision/stable/models.html) assigns users responsibility for checking permission for their use case.
 
 No weight artifact is approved yet. Configuration rejects any non-null pretrained weight setting. Before selecting a baseline, record the exact weight URL, version, checksum, model card, explicit weight terms, training-data restrictions, attribution and redistribution conditions in this file. This pending artifact review blocks pretrained experiments, not the current random-initialization smoke test.

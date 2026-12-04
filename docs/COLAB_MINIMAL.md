@@ -1,0 +1,19 @@
+# Minimal Colab milestone
+
+Open `notebooks/VisionTrust_GPU_Research_Pipeline.ipynb` in Colab, select a GPU runtime, and add a read-only fine-grained `GITHUB_TOKEN` in Colab Secrets with Contents: Read access to this private repository. Enable notebook access to the secret. The notebook also supports an unsaved password prompt. It never puts a token in the Git URL or writes Git credentials.
+
+Run cells top to bottom. Set `SOURCE_REVISION` to the delivered commit for exact source reproduction. The notebook resolves and detaches the source SHA, installs the pinned torch/torchvision pair, downloads Oxford-IIIT Pet into temporary `/content` storage, validates official trainval samples, and creates a deterministic 80/20 breed-stratified train/validation split. Official test membership is preserved and no test dataset or test evaluation is created.
+
+The model is a torchvision ImageNet-pretrained ResNet18 encoder with a U-Net decoder. Images and masks are resized together to 224px (bilinear image, nearest-neighbor mask); ImageNet normalization is applied in the model. Trimap foreground=1, background=2, boundary=3; boundaries are ignored in loss and metrics. Validation scores are means of per-image foreground IoU/Dice, not a multiclass benchmark. Displayed predictions come from the best actual saved validation checkpoint.
+
+Defaults: seed 42, batch size 8, 3 epochs, AdamW learning rate 0.0003, mixed precision on CUDA. Change settings before starting and use a new `RUN_ID` for any scientific configuration change. No early stopping or additional research components are included in this minimal milestone.
+
+CUDA deterministic algorithms use warn-only mode because bilinear decoder gradients can lack a deterministic kernel. The notebook prints this limitation; seeds and saved RNG support recovery but do not establish bit-identical GPU replay.
+
+To resume after disconnection, reconnect Drive and rerun the same notebook cells with the same source SHA, `RUN_ID` and configuration. Dataset extraction in `/content` is temporary and may need downloading again. Numbered checkpoints under `/content/drive/MyDrive/VisionTrust/checkpoints/RUN_ID/` include model, optimizer, AMP scaler, RNG and minibatch cursor. They are saved every 50 batches and each epoch; work since the last checkpoint may replay. The existing checkpoint manager verifies SHA-256, preserves completed runs, and skips completed training. Only one session may write a given run ID. Drive sync and exact reconstruction across different hardware are not guaranteed.
+
+Validation history and checkpoints remain together. Dataset/split metadata goes to `manifests/`; environment and package versions to `logs/`; actual preview arrays/metrics to `results/RUN_ID/` and figures to `figures/RUN_ID/`. Model downloads use `model_cache/`. No metrics or example predictions are prepopulated.
+
+Oxford's [publisher webpage](https://www.robots.ox.ac.uk/~vgg/data/pets/) specifies CC BY-SA 4.0; the archive contains older research-only wording. This notebook is for private noncommercial research, with no redistribution clearance claimed. See `docs/licenses.md` for the recorded discrepancy. The [torchvision weight documentation](https://docs.pytorch.org/vision/0.24/models/generated/torchvision.models.resnet18.html) identifies `IMAGENET1K_V1`; [torchvision's terms notice](https://docs.pytorch.org/vision/0.24/models.html) says weight and training-data terms can differ from source-code licensing. Initialization checks the published filename hash prefix and records the downloaded file's full SHA-256. Do not infer unrestricted redistribution rights from the BSD source license.
+
+Substantial AI assistance was used in development. Local checks use synthetic software fixtures only. GPU training, validation scores and predictions remain unexecuted until the owner runs Colab. The broader research framework is paused, and its in-progress files are preserved separately in the local working tree.
