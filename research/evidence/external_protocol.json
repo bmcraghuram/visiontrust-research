@@ -1,0 +1,72 @@
+{
+  "source_protocol": "046012defc0d269b6ee4409f10486be4deed58b5c5d6529cee3e52c5cba41887",
+  "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "checkpoints": {
+    "last_21": {
+      "file": "checkpoints/advanced_v2/last_21/epoch_08.pt",
+      "sha256": "62e6fd6af7236bf5a497daa3a794f15aaeec244c70e880cd03c095db0e293392"
+    },
+    "last_42": {
+      "file": "checkpoints/advanced_v2/last_42/epoch_08.pt",
+      "sha256": "1d1cf84661c9f1a3c1259cd2bc8d54f22395ad7beff73b9227e7709ce26efd02"
+    },
+    "last_123": {
+      "file": "checkpoints/advanced_v2/last_123/epoch_08.pt",
+      "sha256": "815eb0e36fd456509d2bd7e8c79c47be9cfb327c3f208141f67c288452086e5d"
+    },
+    "full_21": {
+      "file": "checkpoints/advanced_v2/full_21/epoch_08.pt",
+      "sha256": "74438278792a4b6e3d243856537283df5ba4dbb732644a8364b8bfe54f0f90c2"
+    },
+    "full_42": {
+      "file": "checkpoints/advanced_v2/full_42/epoch_08.pt",
+      "sha256": "3b705d348215b60652c1561aa48593da554597ebf3bbcabeb7e13dd6925ae629"
+    },
+    "full_123": {
+      "file": "checkpoints/advanced_v2/full_123/epoch_08.pt",
+      "sha256": "69a97b33cc9791dee84d4528cf6c7ac87c1401fc6163e962e29cd664266da284"
+    },
+    "no_prototype_21": {
+      "file": "checkpoints/advanced_v2/no_prototype_21/epoch_08.pt",
+      "sha256": "5a109b4eda554b893ae396c7f80c41a7bcdbb88246c1e1bff3f090f2bb16c432"
+    },
+    "no_prototype_42": {
+      "file": "checkpoints/advanced_v2/no_prototype_42/epoch_08.pt",
+      "sha256": "84fd5ff816bc6f65c9a4cdd280a1eb0dfd3a7c0a4bd98eeaedeebeb2939b5341"
+    },
+    "no_prototype_123": {
+      "file": "checkpoints/advanced_v2/no_prototype_123/epoch_08.pt",
+      "sha256": "26da5f61bfdc4f83b1e0dfbc579f19791432ebb8e16529363274b4d0944f9f65"
+    },
+    "no_consistency_21": {
+      "file": "checkpoints/advanced_v2/no_consistency_21/epoch_08.pt",
+      "sha256": "c71611e7bcb0ad1765bf90853448159811f85872434658cc25089de09fdc30d4"
+    },
+    "no_consistency_42": {
+      "file": "checkpoints/advanced_v2/no_consistency_42/epoch_08.pt",
+      "sha256": "e85e4088828d9e9f3f7040f784f5648dd185de69a168eefa7eb59877e9d36bb2"
+    },
+    "no_consistency_123": {
+      "file": "checkpoints/advanced_v2/no_consistency_123/epoch_08.pt",
+      "sha256": "681bb5cecd73156c5832cd2ae81d41be1206261313f28a82457823d02ee9e24f"
+    }
+  },
+  "variants": [
+    "last",
+    "full",
+    "no_prototype",
+    "no_consistency"
+  ],
+  "seeds": [
+    21,
+    42,
+    123
+  ],
+  "dataset": "VOC2012 segmentation val",
+  "target": "union of cat(8) and dog(12); void(255) excluded",
+  "duplicate_rule": "exact RGB or 64-bit dHash distance <=4 against all Oxford trainval/test",
+  "primary": "full minus last clean IoU; image paired bootstrap after averaging seeds",
+  "bootstrap": 1000,
+  "threshold": 0.5,
+  "training_on_voc": false
+}
