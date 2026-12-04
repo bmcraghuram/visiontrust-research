@@ -1,0 +1,47 @@
+{
+  "checkpoint_sha256_unchanged": "82ad9805e694aaedafda797a22e54b706025e63d0e9c4ef74e7a5a96b333af70",
+  "config": {
+    "data_root": "data/oxford-iiit-pet",
+    "device": "auto",
+    "image_size": 64,
+    "name": "pet-single-sample-infrastructure-smoke",
+    "output_root": "runs",
+    "pretrained_weights": null,
+    "sample_id": "boxer_16",
+    "seed": 42
+  },
+  "note": "Actual official sample; untrained model. No performance metric or training claim.",
+  "recorded_utc": "2026-12-04T17:57:32.631316+00:00",
+  "results": [
+    {
+      "run_id": "initial-cpu-smoke-20261204",
+      "status": "checkpointed"
+    },
+    {
+      "device": "cpu",
+      "finite_loss": true,
+      "input_sha256": {
+        "image_sha256": "34557e46d2d28db1ec5cf49f90b58e9503a2d655387bee8a22cab154def900c7",
+        "mask_sha256": "17ee62f667436567ae945964d381db0423a940a2e02d29c4f6f35f961b80ca1c"
+      },
+      "kind": "infrastructure_smoke_untrained_forward",
+      "logits_shape": [
+        1,
+        3,
+        64,
+        64
+      ],
+      "note": "No accuracy/IoU claim; random initialization and no optimization.",
+      "resumed": true,
+      "sample_id": "boxer_16",
+      "status": "complete",
+      "training_steps": 0
+    },
+    {
+      "run_id": "initial-cpu-smoke-20261204",
+      "status": "already_complete"
+    }
+  ],
+  "run_id": "initial-cpu-smoke-20261204",
+  "separate_process_invocations": 3
+}

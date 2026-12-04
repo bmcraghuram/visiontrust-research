@@ -1,0 +1,28 @@
+test_archive_rejects_traversal_and_links (test_infrastructure.InfrastructureTests.test_archive_rejects_traversal_and_links) ... ok
+test_atomic_failure_preserves_previous_file (test_infrastructure.InfrastructureTests.test_atomic_failure_preserves_previous_file) ... ok
+test_changed_config_rejected (test_infrastructure.InfrastructureTests.test_changed_config_rejected) ... ok
+test_concurrent_writer_rejected (test_infrastructure.InfrastructureTests.test_concurrent_writer_rejected) ... ok
+test_config_portable_paths (test_infrastructure.InfrastructureTests.test_config_portable_paths) ... ok
+test_config_rejects_pretrained_and_unknown_keys (test_infrastructure.InfrastructureTests.test_config_rejects_pretrained_and_unknown_keys) ... ok
+test_context_required (test_infrastructure.InfrastructureTests.test_context_required) ... ok
+test_corrupt_checkpoint_rejected (test_infrastructure.InfrastructureTests.test_corrupt_checkpoint_rejected) ... ok
+test_cuda_tensor_execution (test_infrastructure.InfrastructureTests.test_cuda_tensor_execution) ... skipped 'CUDA hardware unavailable'
+test_device_auto_cpu (test_infrastructure.InfrastructureTests.test_device_auto_cpu) ... ok
+test_device_auto_cuda_detection (test_infrastructure.InfrastructureTests.test_device_auto_cuda_detection) ... ok
+test_exact_resume_optimizer_scheduler_and_rng (test_infrastructure.InfrastructureTests.test_exact_resume_optimizer_scheduler_and_rng) ... ok
+test_existing_checkpoint_and_completed_run_immutable (test_infrastructure.InfrastructureTests.test_existing_checkpoint_and_completed_run_immutable) ... ok
+test_invalid_device (test_infrastructure.InfrastructureTests.test_invalid_device) ... ok
+test_loader_converts_grayscale_to_rgb (test_infrastructure.InfrastructureTests.test_loader_converts_grayscale_to_rgb) ... ok
+test_notebook_clean_valid_code (test_infrastructure.InfrastructureTests.test_notebook_clean_valid_code) ... ok
+test_orphan_checkpoint_not_loaded (test_infrastructure.InfrastructureTests.test_orphan_checkpoint_not_loaded) ... ok
+test_real_dataset_resume (test_infrastructure.InfrastructureTests.test_real_dataset_resume) ... ok
+test_safe_archive_extract (test_infrastructure.InfrastructureTests.test_safe_archive_extract) ... ok
+test_schema_invalid_mask_reported (test_infrastructure.InfrastructureTests.test_schema_invalid_mask_reported) ... ok
+test_schema_partial_validation_labeled (test_infrastructure.InfrastructureTests.test_schema_partial_validation_labeled) ... ok
+test_schema_split_leakage_rejected (test_infrastructure.InfrastructureTests.test_schema_split_leakage_rejected) ... ok
+test_unsafe_run_id (test_infrastructure.InfrastructureTests.test_unsafe_run_id) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.366s
+
+OK (skipped=1)

@@ -1,0 +1,23 @@
+{
+  "configs/sample-smoke.json": "24b170d749ac984073c35c2f0a5ec5449b98c64a7f51c6513fed0692b074f7ba",
+  "configs/smoke.json": "c7b070e0c8e5ecbcd71cd6c5595460bb51945c8e172b19108eb7d2d1dad11935",
+  "notebooks/01_colab_pipeline.ipynb": "77d4a4abc0a494908b298ee18a4e83e7cc9adf90f2c42476c42aa4bfdb79104f",
+  "pyproject.toml": "00c5d346e6e335c5588c6e71b87ea86f6481969586117a8eb68c8a289586845b",
+  "requirements-colab.txt": "ae78770573d8b8ef0c36a46b696c207f0c70cf551a45d122623b94ec1b770a80",
+  "requirements-cpu.txt": "b189f06e9438aaf6f9f1ca7e5cf4a176724d67c5dd30cef8ea2f62569eca12e6",
+  "requirements-local.lock.txt": "679eeac9fa1b9d3fb048691881c8c5d0c095dcda4548b3f6d8ef92e758c5651b",
+  "scripts/check_artifacts.py": "63d6b9073d1c7470e7945f7503f5166e57d1052377c880fd60887f4d1f9a5c63",
+  "scripts/record_smoke.py": "f2c6b62e5842ac44c26f1da0c9997640c81d3adb9a16748ca9b85620f3890370",
+  "scripts/setup_local.ps1": "136630e8a549bd6e039c882299d41690a5bff2dd38bd5b518178ed813237d672",
+  "scripts/validate_setup.py": "f0eb7bdbda91b5324ec1bcb8582626ed745b90b71eabe67725172bfa088729c4",
+  "src/visiontrust/__init__.py": "5d7212941262117e80b615d25036da194d4d69130bbb96a8a6f095f052e926fe",
+  "src/visiontrust/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+  "src/visiontrust/cli.py": "5d7abd3c14648ddcc6687aecabef2f650504064222dc013fa4878cf375290c8f",
+  "src/visiontrust/config.py": "511bf2e17a6d65154906361ed2fde98f0043fc8fb33fbd7ee6bc035bfd5fc416",
+  "src/visiontrust/data.py": "2cddb00cebfa70fd347d89006303785c2908851c3535f76109a5cb1167df338e",
+  "src/visiontrust/device.py": "b9f8497584a6a651f3f2b8096b8761cdb435a58767bc07798315c62f91eae5fe",
+  "src/visiontrust/experiments.py": "6c0e5fb902e7a935cac9a607e631638ad0a3310f93b63b24ef499f52e0e91c8a",
+  "src/visiontrust/io.py": "4ce416937d6bd692ebab234f4083510434368e1689db17910cccec4b3a21a02b",
+  "src/visiontrust/smoke.py": "f7da162b5a70dc5e6fb0ead18a1d849985b46d053787a4b1da99b33940993f57",
+  "tests/test_infrastructure.py": "29f428e80944e5a73a1b10008a91e0fa6f17b429dd2a54aac295adc638a82482"
+}

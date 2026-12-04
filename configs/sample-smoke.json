@@ -1,0 +1,10 @@
+{
+  "name": "pet-single-sample-infrastructure-smoke",
+  "seed": 42,
+  "device": "auto",
+  "image_size": 64,
+  "pretrained_weights": null,
+  "data_root": "data/oxford-iiit-pet",
+  "output_root": "runs",
+  "sample_id": "boxer_16"
+}

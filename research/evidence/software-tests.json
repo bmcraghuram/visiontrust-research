@@ -1,0 +1,20 @@
+{
+  "compileall_passed": true,
+  "errors": 0,
+  "failures": 0,
+  "passed": 22,
+  "pip_check": {
+    "output": "No broken requirements found.",
+    "returncode": 0,
+    "stderr": ""
+  },
+  "recorded_utc": "2026-12-04T17:57:39.220746+00:00",
+  "scope": "Local Windows CPU; mocked CUDA detection is not GPU execution",
+  "skipped": [
+    {
+      "reason": "CUDA hardware unavailable",
+      "test": "test_cuda_tensor_execution (test_infrastructure.InfrastructureTests.test_cuda_tensor_execution)"
+    }
+  ],
+  "tests_run": 23
+}

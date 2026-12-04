@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=78,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visiontrust"
+version = "0.1.0"
+description = "Independent research infrastructure for robust visual localization, segmentation and explainability under distribution shift"
+requires-python = ">=3.11,<3.15"
+dependencies = ["torch==2.9.1", "torchvision==0.24.1", "numpy>=2.0,<3", "Pillow>=11,<14", "filelock>=3.16,<5"]
+
+[project.scripts]
+visiontrust = "visiontrust.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

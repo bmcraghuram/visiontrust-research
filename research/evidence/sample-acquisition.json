@@ -1,0 +1,13 @@
+{
+  "annotation_md5": "95a8c909bbe2e81eed6a22bccdf3f68f",
+  "annotation_sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+  "annotation_url": "https://www.robots.ox.ac.uk/~vgg/data/pets/data/annotations.tar.gz",
+  "full_image_archive_verified": false,
+  "image_sha256": "34557e46d2d28db1ec5cf49f90b58e9503a2d655387bee8a22cab154def900c7",
+  "image_url": "https://www.robots.ox.ac.uk/~vgg/data/pets/data/images.tar.gz",
+  "license": "CC-BY-SA-4.0",
+  "note": "HTTPS official tar prefix; full image archive fingerprint not verified.",
+  "sample_id": "boxer_16",
+  "scope": "single_sample",
+  "source": "https://www.robots.ox.ac.uk/~vgg/data/pets/"
+}

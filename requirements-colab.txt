@@ -1,0 +1,7 @@
+# Install from PyPI, which supplies CUDA-enabled Linux wheels for this pair.
+# Do not use requirements-cpu.txt on Colab. Restart runtime after installation.
+torch==2.9.1
+torchvision==0.24.1
+numpy>=2.0,<3
+Pillow>=11,<14
+filelock>=3.16,<5

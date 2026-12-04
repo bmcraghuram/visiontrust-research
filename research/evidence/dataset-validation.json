@@ -1,0 +1,27 @@
+{
+  "checked_samples": 1,
+  "errors": [],
+  "full_validation": false,
+  "head_xml_present": 1,
+  "image_modes": {
+    "RGB": 1
+  },
+  "selected_sample_ids": [
+    "boxer_16"
+  ],
+  "split_overlap": 0,
+  "split_sha256": {
+    "test": "a5454003774ffe01f4f322756d3ba5495bae21cb30bb217ab285dbfa2bef245c",
+    "trainval": "408f3f609481b939c94634169e6413414b733a3faeba440cbdcc5c02142eebdc"
+  },
+  "split_sizes": {
+    "test": 3669,
+    "trainval": 3680
+  },
+  "trimap": {
+    "1": "pet",
+    "2": "background",
+    "3": "boundary/uncertain"
+  },
+  "valid": true
+}
