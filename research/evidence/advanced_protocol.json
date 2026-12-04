@@ -1,0 +1,34 @@
+{
+  "split": "7d37753fb6b523104bde8a3293d5a449a2bbb428f5fa1f48318bb252d90efee8",
+  "prior_ids_sha": "b4c258ee0a731a31b86950217d665ced1f8367c9f12fc38804d391228fa17330",
+  "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "seeds": [
+    21,
+    42,
+    123
+  ],
+  "epochs": 8,
+  "variants": [
+    "last",
+    "fusion",
+    "boundary",
+    "prototype",
+    "full",
+    "no_boundary",
+    "no_prototype",
+    "no_consistency"
+  ],
+  "train_n": 1000,
+  "confirmation": "all remaining official test IDs",
+  "shifts": [
+    "contrast",
+    "motion",
+    "pixelate"
+  ],
+  "primary": "full-last mean shifted IoU",
+  "margin": 0.01,
+  "threshold": 0.7,
+  "coverage": 0.8,
+  "bootstrap": 1000,
+  "external": false
+}
