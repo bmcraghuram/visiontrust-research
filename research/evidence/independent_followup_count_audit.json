@@ -1,0 +1,64 @@
+{
+  "rows": 6561,
+  "unique_images": 243,
+  "max_iou_count_discrepancy": 2.9798088552190904e-8,
+  "max_dice_count_discrepancy": 2.9800325318518617e-8,
+  "effects": [
+    {
+      "n": 1000,
+      "comparison": "consistency-last",
+      "delta": 0.0340831000092778,
+      "approx_ci95": [
+        0.0248374489885953,
+        0.04434932239477578
+      ]
+    },
+    {
+      "n": 1000,
+      "comparison": "consistency-augmentation",
+      "delta": 0.001248709861296435,
+      "approx_ci95": [
+        0.0009123003800158139,
+        0.0016325162238197313
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-last",
+      "delta": 0.03855015540020272,
+      "approx_ci95": [
+        0.02915132083049851,
+        0.049466012941292686
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-augmentation",
+      "delta": 0.000058103332344559075,
+      "approx_ci95": [
+        -0.0001592388879942174,
+        0.0002848646502599449
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-last",
+      "delta": 0.03300244148708217,
+      "approx_ci95": [
+        0.024196654972102907,
+        0.043395257911380464
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-augmentation",
+      "delta": 0.00030534616728991625,
+      "approx_ci95": [
+        -0.00003482619062863123,
+        0.0006884561164307181
+      ]
+    }
+  ],
+  "all_reported_means_match": true,
+  "scope": "Recomputed from saved pixel counts, not new inference. Image bootstrap conditional on three fixed seeds; LCG independent approximate percentile check."
+}
