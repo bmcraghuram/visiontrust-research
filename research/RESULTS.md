@@ -18,7 +18,7 @@ Budget | Oxford consistency vs clean (pp) | Oxford consistency vs augmentation (
 2000 | 13.7350 | 0.3069 | 3.8550 | 0.0058
 2480 | 10.4994 | 0.4165 | 3.3002 | 0.0305
 
-Most benefit is attributable to corruption-aware training rather than incremental consistency. External incremental CIs cross zero at 2000 and 2480. Oxford follow-up is exploratory because test outcomes had been inspected. VOC follow-up reuses the same cohort, not a new independent replication.
+The incremental consistency effect is small relative to the full-versus-clean contrast. Because the clean arm also differs in feature fusion and boundary supervision, the remainder cannot be attributed uniquely to augmentation. External incremental CIs cross zero at 2000 and 2480. Oxford follow-up is exploratory because test outcomes had been inspected. VOC follow-up reuses the same cohort, not a new independent replication.
 
 ## Negative results
 Original explanation-aware failure detection AUROC delta -0.0008388768 (95% CI -0.0019747342 to 0.0003110877). No practical benefit established. Prototype removal costs approximately 0.0041 pp shifted IoU; conditional refinement limited. Representation features show promising descriptive failure detection under selected shifts, not formal guarantees.
