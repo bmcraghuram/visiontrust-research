@@ -1,0 +1,12 @@
+# Final consolidation validation — 2026-12-04
+
+## Executed checks
+- Ten new unit tests passed (five evidence dashboard and five research-core tests). CPU environment: PyTorch 2.10.0+cpu, torchvision 0.25.0+cpu. Isolated local harness, not a complete clean clone test of legacy infrastructure. Exact Git blob hashes of the tested four source files matched the repository: app/evidence_dashboard.py 92f1b6f4670a0ec03c6c2f8d7d26a7ec3cf63218; tests/test_evidence_dashboard.py 1c475b352f5a5c09cc2d394bbbbbd25ef3fe5b2f; src/visiontrust/research_core.py 5edabd1cdc3b7a1e8e17a640c6f96bd2a2759963; tests/test_research_core.py 94c81e46519c4225e4d19cbd0bbfa0f8960a7a5d.
+- Dashboard HTTP smoke: overview, matched controls with 2480 budget, DINOv2 benchmark filter, advanced reliability returned HTTP 200; unauthorized route /private returned 404. Local loopback only; no public deployment.
+- Six archived research notebook originals passed nbformat validation and Python AST parsing. Notebook archive is output-free.
+- Independent CPU audit of 248,589 internal shifted prediction records: all six effect means and 1,000-replicate paired bootstrap intervals reproduced to absolute tolerance 1e-12; count metric errors < 3e-8. SHA256 fingerprints match the owner manifest.
+- Independent audit of 2,916 original VOC and 6,561 matched follow-up VOC rows: all reported paired means reproduced, count metric errors < 3e-8. Follow-up NumPy bootstrap replay also reproduced all six intervals. Original VOC approximate bootstrap used a different seeded random generator, with a similar interval. See independent count audit JSONs.
+- The reusable script scripts/audit_frozen_counts.py ran successfully on both saved follow-up cohorts (248,589 internal and 6,561 external rows). It requires numpy and pandas. Its tested Git blob SHA is 81d7bd517d83ab28ba4bb373246f7104b901a45b.
+
+## Scope and provenance
+No new model training or checkpoint GPU inference was performed in consolidation. The previously passed GPU reproduction was owner-executed in Colab; these local tests cover synthetic tensor mechanics, saved data integrity and evidence rendering. The archived original notebooks remain the authoritative execution path. The full historical per-image internal CSVs are retained in owner's Drive; their checksums are in the original manifest. Raw images and weights are not redistributed. Historical failure and later successful reproduction remain visible.
