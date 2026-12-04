@@ -25,6 +25,13 @@ DINOv2 with 100 labels exceeded the matched ConvNeXt V2 decoder with 1,000 label
 - [Reproducibility guide](research/REPRODUCIBILITY.md)
 - [Model/data card](research/MODEL_DATA_CARD.md)
 - [Validation report](research/VALIDATION.md)
+- [Mathematical methodology](research/METHODOLOGY.md)
+- [Related-work comparison](research/RELATED_WORK.md)
+- [PhD interview guide](research/INTERVIEW_GUIDE.md)
+
+![Label efficiency from archived benchmark](research/figures/label_efficiency.svg)
+
+![Matched augmentation-controlled effect estimates](research/figures/consistency_effects.svg)
 
 ## Run the local evidence studio
 
@@ -50,10 +57,10 @@ python -m unittest discover -s tests -p "test_research_core.py" -v
 python -m unittest discover -s tests -p "test_evidence_dashboard.py" -v
 ```
 
-The research-core tests require compatible PyTorch and torchvision. Tests are CPU-only and do not download weights or data. The new dashboard/core tests passed in an isolated local harness with source blob hashes matching the committed files. See the validation report for scope.
+The research-core tests require compatible PyTorch and torchvision. Tests are CPU-only and do not download weights or data. The new dashboard/core tests passed in an isolated local harness with source blob hashes matching the committed files. See the validation report for scope. For saved prediction-count verification, use `python scripts/audit_frozen_counts.py /path/to/budget/oxford_followup` (NumPy and pandas required).
 
 ## Limitations and privacy
 
-Principal IoU excludes ambiguous trimap pixels; external VOC target differs from the original single-pet task. Follow-up Oxford and VOC evaluations reuse previously inspected cohorts. Bootstrap intervals condition on three seeds. Pretraining overlap is unknown. No formal risk guarantee or comprehensive novelty review. Raw images, weights, credentials and large internal per-image CSVs are not included; the original Drive manifest preserves checksums for evidence not committed here. The repository is intended to remain private.
+Principal IoU excludes ambiguous trimap pixels; external VOC target differs from the original single-pet task. Follow-up Oxford and VOC evaluations reuse previously inspected cohorts. Bootstrap intervals condition on three seeds. Pretraining overlap is unknown. No formal risk guarantee or comprehensive novelty review. Raw images, weights, credentials and large internal per-image CSVs are not included; the original Drive manifest preserves checksums for evidence not committed here. The repository is intended to remain private. The original experiments are frozen; the evidence studio is a local application, not a public deployment.
 
 [Historical infrastructure setup](docs/INITIAL_README.md)
