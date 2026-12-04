@@ -1,0 +1,37 @@
+{
+  "base_sha": "bf7b8db34d447481d06c03d807758dbe633f5bd2fe0ec0619971a1d810523506",
+  "split_sha": "7d37753fb6b523104bde8a3293d5a449a2bbb428f5fa1f48318bb252d90efee8",
+  "seed": 42,
+  "test_n": 600,
+  "threshold": 0.7,
+  "coverage": 0.8,
+  "bootstrap": 1000,
+  "known": [
+    "clean",
+    "noise",
+    "blur",
+    "brightness"
+  ],
+  "heldout": [
+    "jpeg",
+    "lowres",
+    "occlusion"
+  ],
+  "severity": [
+    1,
+    2
+  ],
+  "features": [
+    "entropy",
+    "margin",
+    "area",
+    "boundary_entropy",
+    "flip_iou",
+    "bright_iou",
+    "attr_flip",
+    "attr_bright"
+  ],
+  "primary": "heldout paired AUROC improvement",
+  "margin": 0.02,
+  "external": false
+}
