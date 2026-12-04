@@ -1,0 +1,81 @@
+{
+  "scope": "Independent Python/NumPy recomputation from saved shifted pixel-count CSVs; no new GPU inference.",
+  "records": 248589,
+  "unique_images": 3069,
+  "conditions": 3,
+  "models_per_image_per_condition": 27,
+  "max_count_metric_error": 2.981e-8,
+  "all_six_reported_effects_and_bootstrap_intervals_matched": true,
+  "files": {
+    "contrast.csv": "0d7c8e80ff1988a592e7217c2a88873054bd79b5b5f5439c0b7410998faad925",
+    "motion.csv": "d99d7508f9fb1c05d96388f33c0e725bbf978bed9410bfb0d502fbaf94152e8a",
+    "pixelate.csv": "c3a561bfc93f8d7e1d67019e7cb6c97b4a85c9bd8e17689bbfe251c9129372b9"
+  },
+  "seed_deltas": [
+    {
+      "n": 1000,
+      "comparison": "consistency-last",
+      "delta": 0.08708386177430358,
+      "seeds": [
+        0.09774323696064868,
+        0.11639636222132155,
+        0.047111986140940476
+      ]
+    },
+    {
+      "n": 1000,
+      "comparison": "consistency-augmentation",
+      "delta": 0.004216448537835901,
+      "seeds": [
+        0.0025728239079023663,
+        0.0025979221340123315,
+        0.007478599571592914
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-last",
+      "delta": 0.13735041019435212,
+      "seeds": [
+        0.16367421670673643,
+        0.1188263409989212,
+        0.12955067287739874
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-augmentation",
+      "delta": 0.003068724472607151,
+      "seeds": [
+        0.0036929048809949405,
+        0.00263677665259332,
+        0.0028764918842332232
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-last",
+      "delta": 0.10499432241753874,
+      "seeds": [
+        0.13618945572257046,
+        0.10378446523463813,
+        0.07500904629540761
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-augmentation",
+      "delta": 0.00416503723944408,
+      "seeds": [
+        0.004430853431985571,
+        0.003790361213138249,
+        0.004273897073208466
+      ]
+    }
+  ],
+  "seed_order": [
+    21,
+    42,
+    123
+  ]
+}
