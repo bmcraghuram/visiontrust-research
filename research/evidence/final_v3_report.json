@@ -1,0 +1,328 @@
+{
+  "status": "completed",
+  "existing_advanced": {
+    "primary": {
+      "a": "full",
+      "b": "last",
+      "n": 3069,
+      "delta": 0.08712534294674987,
+      "ci95": [
+        0.08440595737145679,
+        0.08978129393252991
+      ],
+      "conclusion": "practical improvement supported"
+    },
+    "ablations": [
+      {
+        "a": "full",
+        "b": "last",
+        "n": 3069,
+        "delta": 0.08712534294674987,
+        "ci95": [
+          0.08440595737145679,
+          0.08978129393252991
+        ]
+      },
+      {
+        "a": "full",
+        "b": "fusion",
+        "n": 3069,
+        "delta": 0.102974369698986,
+        "ci95": [
+          0.10030741445082413,
+          0.10581679261162576
+        ]
+      },
+      {
+        "a": "full",
+        "b": "boundary",
+        "n": 3069,
+        "delta": 0.11664046605271806,
+        "ci95": [
+          0.1138366869701302,
+          0.11950841196456202
+        ]
+      },
+      {
+        "a": "full",
+        "b": "prototype",
+        "n": 3069,
+        "delta": 0.11663833743134057,
+        "ci95": [
+          0.11383480255605723,
+          0.11950731589234942
+        ]
+      },
+      {
+        "a": "full",
+        "b": "no_boundary",
+        "n": 3069,
+        "delta": 0.0049863393267209925,
+        "ci95": [
+          0.0041355162545868625,
+          0.005820942740736354
+        ]
+      },
+      {
+        "a": "full",
+        "b": "no_prototype",
+        "n": 3069,
+        "delta": 4.093308022961256e-05,
+        "ci95": [
+          3.8646100898974027e-05,
+          4.2984297697761455e-05
+        ]
+      },
+      {
+        "a": "full",
+        "b": "no_consistency",
+        "n": 3069,
+        "delta": 0.11663841796988876,
+        "ci95": [
+          0.11383489539062258,
+          0.11950733040462333
+        ]
+      }
+    ],
+    "confirmation_images": 3069,
+    "trials": 24,
+    "rows": 294624,
+    "reproduction": {
+      "n": 600,
+      "mean_abs": 0.09662833832204341,
+      "mean_new": 0.8802436991284291,
+      "mean_old": 0.9732523902257284,
+      "tolerance": 0.005,
+      "passed": false
+    },
+    "external": {
+      "status": "blocked",
+      "reason": "VOC terms review not enabled"
+    },
+    "limitations": [
+      "fixed frozen DINOv2; no DINOv3 or SAM2",
+      "trimap soft targets are proxies, not exact boundaries",
+      "empirical risk thresholds, no conformal guarantee",
+      "new synthetic shifts, not natural shift unless external completed",
+      "AI-assisted; novelty unverified",
+      "latency measured in batches; refinement cost estimated"
+    ]
+  },
+  "master_reproduction": [
+    {
+      "seed": 21,
+      "n": 600,
+      "mean_abs": 4.773959005888173e-17,
+      "mean_new": 0.9746398278077444,
+      "mean_old": 0.9746398278077444,
+      "passed": true
+    },
+    {
+      "seed": 42,
+      "n": 600,
+      "mean_abs": 5.2550556498924076e-17,
+      "mean_new": 0.9732523902257284,
+      "mean_old": 0.9732523902257284,
+      "passed": true
+    },
+    {
+      "seed": 123,
+      "n": 600,
+      "mean_abs": 4.6721885619642005e-17,
+      "mean_new": 0.9734903628627459,
+      "mean_old": 0.9734903628627459,
+      "passed": true
+    }
+  ],
+  "advanced_reproduction": {
+    "n": 3069,
+    "mean_abs": 4.8935453868079214e-17,
+    "max_trial_mean_abs": 5.211066363546882e-17,
+    "passed": true
+  },
+  "external_existing": {
+    "status": "completed",
+    "primary": {
+      "comparison": "full-last",
+      "n": 243,
+      "delta": 0.03411243400288636,
+      "ci95": [
+        0.02459237041866563,
+        0.04489757243313268
+      ]
+    },
+    "exploratory": [
+      {
+        "comparison": "full-no_prototype",
+        "n": 243,
+        "delta": 2.2726682805560382e-05,
+        "ci95": [
+          8.657728979785324e-06,
+          3.895452667656485e-05
+        ]
+      },
+      {
+        "comparison": "full-no_consistency",
+        "n": 243,
+        "delta": 0.019595481346735655,
+        "ci95": [
+          0.01093266473470488,
+          0.029695485339855155
+        ]
+      }
+    ],
+    "external_n": 243,
+    "training_n": 1000,
+    "external_training_n": 0,
+    "excluded_overlap": 0,
+    "metric_audit": true,
+    "protocol_sha": "27e0280ae359fdf34d8c83b34fda5442e608f33723c9624e7bf597b670be43f4",
+    "prediction_sha": "24a7919de134eabc88e290624879ca1e7b819fcb23a97ce23b5687641a4e6a0b",
+    "limitations": [
+      "VOC cat/dog union differs from Oxford single-pet task",
+      "void excluded; boundary metric affected by void handling",
+      "heuristic overlap screening; pretraining overlap unknown",
+      "three fixed seeds; bootstrap across images",
+      "prior master_v1 reproduction failure remains unresolved"
+    ]
+  },
+  "external_followup": {
+    "status": "completed",
+    "n": 243,
+    "effects": [
+      {
+        "n": 1000,
+        "comparison": "consistency-last",
+        "images": 243,
+        "delta": 0.034083100009277785,
+        "ci95": [
+          0.02455666005772389,
+          0.044844702193903165
+        ]
+      },
+      {
+        "n": 1000,
+        "comparison": "consistency-augmentation",
+        "images": 243,
+        "delta": 0.001248709861296435,
+        "ci95": [
+          0.000913959912175182,
+          0.0016468179418573745
+        ]
+      },
+      {
+        "n": 2000,
+        "comparison": "consistency-last",
+        "images": 243,
+        "delta": 0.03855015540020272,
+        "ci95": [
+          0.02909768991805013,
+          0.05029482951979262
+        ]
+      },
+      {
+        "n": 2000,
+        "comparison": "consistency-augmentation",
+        "images": 243,
+        "delta": 5.8103332344559075e-05,
+        "ci95": [
+          -0.00015668853292106328,
+          0.00028166934970474885
+        ]
+      },
+      {
+        "n": 2480,
+        "comparison": "consistency-last",
+        "images": 243,
+        "delta": 0.03300244148708216,
+        "ci95": [
+          0.02441696116023037,
+          0.04355090604941724
+        ]
+      },
+      {
+        "n": 2480,
+        "comparison": "consistency-augmentation",
+        "images": 243,
+        "delta": 0.00030534616728991625,
+        "ci95": [
+          -2.1311345277674422e-05,
+          0.0007000727219371708
+        ]
+      }
+    ]
+  },
+  "new_trials": 27,
+  "unique_training_images": 2480,
+  "internal_followup_effects": [
+    {
+      "n": 1000,
+      "comparison": "consistency-last",
+      "images": 3069,
+      "delta": 0.08708386177430358,
+      "ci95": [
+        0.08436487011843731,
+        0.08973965406655067
+      ]
+    },
+    {
+      "n": 1000,
+      "comparison": "consistency-augmentation",
+      "images": 3069,
+      "delta": 0.004216448537835901,
+      "ci95": [
+        0.00407979151305599,
+        0.004370743907371114
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-last",
+      "images": 3069,
+      "delta": 0.13735041019435212,
+      "ci95": [
+        0.13384133054759925,
+        0.14109565056518342
+      ]
+    },
+    {
+      "n": 2000,
+      "comparison": "consistency-augmentation",
+      "images": 3069,
+      "delta": 0.003068724472607151,
+      "ci95": [
+        0.002960483960746511,
+        0.0031810223903519833
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-last",
+      "images": 3069,
+      "delta": 0.10499432241753874,
+      "ci95": [
+        0.10193404938781966,
+        0.10813352463568769
+      ]
+    },
+    {
+      "n": 2480,
+      "comparison": "consistency-augmentation",
+      "images": 3069,
+      "delta": 0.00416503723944408,
+      "ci95": [
+        0.004004127878006061,
+        0.0043301515045867465
+      ]
+    }
+  ],
+  "limitations": [
+    "Oxford test outcomes previously inspected: new comparisons exploratory",
+    "VOC natural shift is category-union task, not exact Oxford single-pet task",
+    "No formal distribution-free guarantee under shift",
+    "No DINOv3/SAM2; novelty and peer review not established",
+    "Image bootstrap conditional on three fixed seeds; seed tables provided",
+    "External images not redistributed"
+  ],
+  "audit_passed": true
+}
