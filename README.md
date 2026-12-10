@@ -1,66 +1,57 @@
-# VisionTrust — label-efficient and corruption-robust visual segmentation
+# VisionTrust | Label-efficient and corruption-robust semantic segmentation
 
-Independent empirical research on frozen foundation models, dense prediction, corruption-aware training and reliability. AI-assisted, unpublished, and not a claim of state-of-the-art performance.
+**Research focus:** Vision foundation models, dense prediction, data efficiency and robustness.
 
-## Research highlights
+## 1. Research question
+How do frozen pretrained visual representations and corruption-aware training affect segmentation quality when labeled data are scarce or image distributions change?
 
-| Finding | Observed result |
-|---|---:|
-| Completed training trials | 90 reported |
+## 2. Experimental design
+The research compares DINOv2 and ConvNeXt V2 representations, segmentation decoders, augmentation and consistency-based objectives on Oxford-IIIT Pet, with a separate Pascal VOC evaluation without fine-tuning. Follow-up cohorts have prior experimental exposure.
+
+## 3. Methodology
+1. Prepare authorized images, masks and predefined label budgets.
+2. Extract frozen representations and train segmentation decoders under matched conditions.
+3. Evaluate clean and corrupted images using IoU; exclude ambiguous trimap pixels in the principal metric.
+4. Compare the composite SARA method against a clean baseline and isolate incremental consistency using matched augmentation arms.
+5. Evaluate external transfer without fine-tuning, estimate uncertainty across archived predictions and retain negative findings.
+
+## 4. Results
+
+| Measurement | Observed result |
+| --- | ---: |
+| Training trials reported | 90 |
 | Maximum unique labeled training images | 2,480 |
-| Official Oxford-IIIT Pet test images across two cohorts | 3,669 |
-| External Pascal VOC evaluation (no fine-tuning) | 243 images |
-| Original SARA vs single-layer clean baseline, shifted IoU | +8.71 pp (95% CI 8.44–8.98) |
-| Original SARA external IoU | +3.41 pp (95% CI 2.46–4.49) |
+| Oxford-IIIT Pet test images across two cohorts | 3,669 |
+| External Pascal VOC evaluation | 243 images |
+| Composite SARA vs single-layer clean baseline, shifted IoU | +8.71 pp (95% CI 8.44–8.98) |
+| Composite SARA external IoU | +3.41 pp (95% CI 2.46–4.49) |
 | Incremental consistency vs matched augmentation, Oxford | +0.307–0.422 pp |
-| Reproduction | Corrected Colab audits passed |
 
-DINOv2 with 100 labels exceeded the matched ConvNeXt V2 decoder with 1,000 labels on development IoU. The additional consistency objective provided a small improvement over the matched augmentation arm; the larger comparison to clean training also changes the decoder architecture and boundary supervision, so it does not isolate augmentation. Negative explanation-consistency and prototype results are retained.
+DINOv2 with 100 labels exceeded the matched ConvNeXt V2 decoder with 1,000 labels on development IoU. The larger composite comparison changes decoder architecture and boundary supervision as well as training; it does not isolate consistency or augmentation. Negative explanation-consistency and prototype results are retained.
 
-## Browse the research
+![Label-efficiency comparison](research/figures/label_efficiency.svg)
 
-- [Manuscript draft](research/manuscript.md)
-- [Results and caveats](research/RESULTS.md)
-- [Evidence archive](research/evidence/)
-- [Reproducibility guide](research/REPRODUCIBILITY.md)
-- [Model/data card](research/MODEL_DATA_CARD.md)
-- [Validation report](research/VALIDATION.md)
-- [Mathematical methodology](research/METHODOLOGY.md)
-- [Related-work comparison](research/RELATED_WORK.md)
-- [PhD interview guide](research/INTERVIEW_GUIDE.md)
+![Matched consistency comparison](research/figures/consistency_effects.svg)
 
-![Label efficiency from archived benchmark](research/figures/label_efficiency.svg)
+## 5. Reproduce and inspect
+1. Clone with authorized access. Review [license notes](docs/licenses.md).
+2. Read the [mathematical methodology](research/METHODOLOGY.md) and [reproducibility guide](research/REPRODUCIBILITY.md).
+3. Inspect the [archived evidence](research/evidence/) and [notebooks](notebooks/). Use the final consolidated notebook and authorized owner Drive artifacts for full reproduction; the source notebooks are output-free.
+4. Launch the local evidence viewer (Python 3.11+):
+   ```sh
+   python app/evidence_dashboard.py
+   ```
+   Open http://127.0.0.1:8765. It displays archived results, not live segmentation inference.
+5. For lightweight checks, install compatible PyTorch/torchvision and run:
+   ```sh
+   python -m pip install -e .
+   python -m unittest discover -s tests -p "test_research_core.py" -v
+   python -m unittest discover -s tests -p "test_evidence_dashboard.py" -v
+   ```
+   See [validation](research/VALIDATION.md) for actual prior check scope.
 
-![Matched augmentation-controlled effect estimates](research/figures/consistency_effects.svg)
+## 6. Research documentation
+[Manuscript draft](research/manuscript.md) · [Results](research/RESULTS.md) · [Model/data card](research/MODEL_DATA_CARD.md) · [Related work](research/RELATED_WORK.md) · [Interview guide](research/INTERVIEW_GUIDE.md).
 
-## Run the local evidence studio
+Unpublished empirical work. External target semantics differ, confidence intervals condition on three seeds, and pretraining overlap is unknown. No formal risk guarantee or comprehensive novelty review. Raw images, weights, credentials and large per-image files remain outside Git. Development assistance and contribution boundaries are recorded in the original manuscript and research documentation; no claim of unaided implementation. Keep private.
 
-Python 3.11+; the viewer itself requires only the standard library:
-
-```sh
-python app/evidence_dashboard.py
-```
-
-Open http://127.0.0.1:8765. Explore archived metrics, filter model comparisons and inspect the confidence intervals. This is a local results viewer, not a deployed site or a live segmentation service.
-
-## Reproduce the experiments
-
-The six output-free source notebooks under [notebooks](notebooks/) preserve the original research implementations. The main stages are baseline, master, advanced and final consolidated; the foundation benchmark and external validation notebooks are intermediate alternatives, not required additional runs. Use the final notebook with the owner’s existing authorized Drive artifacts. Do not rerun the frozen experiment merely to browse results.
-
-The original setup infrastructure remains available under src/visiontrust, configs and scripts. The notebook-derived reusable core is src/visiontrust/research_core.py. The original notebook paths remain authoritative. Before using datasets or pretrained weights, review [license notes](docs/licenses.md) and the applicable upstream terms.
-
-## Lightweight checks
-
-```sh
-python -m pip install -e .
-python -m unittest discover -s tests -p "test_research_core.py" -v
-python -m unittest discover -s tests -p "test_evidence_dashboard.py" -v
-```
-
-The research-core tests require compatible PyTorch and torchvision. Tests are CPU-only and do not download weights or data. The new dashboard/core tests passed in an isolated local harness with source blob hashes matching the committed files. See the validation report for scope. For saved prediction-count verification, use `python scripts/audit_frozen_counts.py /path/to/budget/oxford_followup` (NumPy and pandas required).
-
-## Limitations and privacy
-
-Principal IoU excludes ambiguous trimap pixels; external VOC target differs from the original single-pet task. Follow-up Oxford and VOC evaluations reuse previously inspected cohorts. Bootstrap intervals condition on three seeds. Pretraining overlap is unknown. No formal risk guarantee or comprehensive novelty review. Raw images, weights, credentials and large internal per-image CSVs are not included; the original Drive manifest preserves checksums for evidence not committed here. The repository is intended to remain private. The original experiments are frozen; the evidence studio is a local application, not a public deployment.
-
-[Historical infrastructure setup](docs/INITIAL_README.md)
