@@ -1,5 +1,8 @@
 # VisionTrust | Label-efficient and corruption-robust semantic segmentation
 
+**[Interactive research walkthrough](RESEARCH_WALKTHROUGH.ipynb)** — Start here for the scientific question, experimental design, step-by-step executable cells, result comparisons and interpretation. Open locally in JupyterLab to run the interactive controls. The notebook reanalyzes archived evidence; the original training and validation records remain authoritative.
+
+
 **Research focus:** Vision foundation models, dense prediction, data efficiency and robustness.
 
 ## 1. Research question
