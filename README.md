@@ -60,3 +60,6 @@ For lightweight code tests, install compatible PyTorch and torchvision, then run
 
 Unpublished empirical work; 90 reported training trials, up to 2,480 labeled training images and 3,669 Oxford test images across two cohorts. The principal IoU excludes ambiguous trimap pixels. VOC cat/dog union differs from Oxford single-pet segmentation. Follow-up cohorts are previously inspected; intervals condition on three fixed seeds, and pretraining overlap is unknown. Raw images, full checkpoints and large internal evidence require authorized local access. The [manuscript](research/manuscript.md) and original research records document contributions and limitations. No state-of-the-art, formal risk guarantee or independently replicated novelty claim.
 
+## Evidence verification
+
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
