@@ -1,0 +1,152 @@
+{
+  "snapshot": "02106431f2492fd489ed0aa3065c31960329f716",
+  "scope": "Full source text read and lexical review-cue inventory for this batch; regex cues can include legitimate code, comments or fixtures and are not confirmed bugs or Python compilation.",
+  "start": 0,
+  "expected_total": 21,
+  "files": [
+    {
+      "path": "app/evidence_dashboard.py",
+      "git_blob_sha": "92f1b6f4670a0ec03c6c2f8d7d26a7ec3cf63218",
+      "lines": 78,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit_frozen_counts.py",
+      "git_blob_sha": "81d7bd517d83ab28ba4bb373246f7104b901a45b",
+      "lines": 58,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit_research.py",
+      "git_blob_sha": "215cccb4cd20a83b39c14cdfd57114bb18fe54b0",
+      "lines": 144,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/check_artifacts.py",
+      "git_blob_sha": "8e916389624541a1202d557bcf780d86cdbc4128",
+      "lines": 39,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/record_smoke.py",
+      "git_blob_sha": "fc15ce82046f31ca18b9bde0dcbbee69bae86e4b",
+      "lines": 39,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/validate_setup.py",
+      "git_blob_sha": "9d5879081fd209a3d3d7714c516fd544f8f53dfa",
+      "lines": 38,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/__init__.py",
+      "git_blob_sha": "c4f4e7bc3cb26430b21c9d6e0be706ce39f7eb36",
+      "lines": 4,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/__main__.py",
+      "git_blob_sha": "4e28416e104515e90fca4b69cc60d0c61fd15d61",
+      "lines": 4,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/cli.py",
+      "git_blob_sha": "4718fc2101d902ea5eca7e8caba9cee6db8ebd72",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/colab_minimal.py",
+      "git_blob_sha": "f09815a24383e976efc8d1c65bcc01140711000f",
+      "lines": 331,
+      "definitions": 19,
+      "review_cues": {
+        "deserialization": [
+          325
+        ]
+      }
+    },
+    {
+      "path": "src/visiontrust/config.py",
+      "git_blob_sha": "a71a10b603bda10b6d0ac733e13c5bd3bd85f05c",
+      "lines": 34,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/data.py",
+      "git_blob_sha": "086c564ebfb321c345f565a317337e0a08d0f117",
+      "lines": 178,
+      "definitions": 8,
+      "review_cues": {
+        "network_io": [
+          43,
+          74,
+          86
+        ]
+      }
+    },
+    {
+      "path": "src/visiontrust/device.py",
+      "git_blob_sha": "1ef8d9c222428b8bb7543f46f983f9f41b87e1a1",
+      "lines": 49,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/experiments.py",
+      "git_blob_sha": "d5b9001a61bf5b4457c4d917204e0c01a0efc06b",
+      "lines": 121,
+      "definitions": 10,
+      "review_cues": {
+        "deserialization": [
+          100
+        ]
+      }
+    },
+    {
+      "path": "src/visiontrust/io.py",
+      "git_blob_sha": "9d29ef9512ca2aaac72c293b2261c444e3755b40",
+      "lines": 34,
+      "definitions": 3,
+      "review_cues": {
+        "destructive_io": [
+          28
+        ]
+      }
+    },
+    {
+      "path": "src/visiontrust/research_core.py",
+      "git_blob_sha": "5edabd1cdc3b7a1e8e17a640c6f96bd2a2759963",
+      "lines": 102,
+      "definitions": 16,
+      "review_cues": {}
+    },
+    {
+      "path": "src/visiontrust/smoke.py",
+      "git_blob_sha": "1fa849b9745084a3b52db36bab4bc52e1c341e16",
+      "lines": 45,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_colab_minimal.py",
+      "git_blob_sha": "a0e9b4f0295da0a4c1923c12b36ef9df125bf8fd",
+      "lines": 80,
+      "definitions": 10,
+      "review_cues": {}
+    }
+  ]
+}

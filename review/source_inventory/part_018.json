@@ -1,0 +1,33 @@
+{
+  "snapshot": "02106431f2492fd489ed0aa3065c31960329f716",
+  "scope": "Full source text read and lexical review-cue inventory for this batch; regex cues can include legitimate code, comments or fixtures and are not confirmed bugs or Python compilation.",
+  "start": 18,
+  "expected_total": 21,
+  "files": [
+    {
+      "path": "tests/test_evidence_dashboard.py",
+      "git_blob_sha": "1c475b352f5a5c09cc2d394bbbbbd25ef3fe5b2f",
+      "lines": 29,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_infrastructure.py",
+      "git_blob_sha": "0dbae3bb605254c83794dbbb0fca06d89d8afc57",
+      "lines": 244,
+      "definitions": 28,
+      "review_cues": {
+        "destructive_io": [
+          192
+        ]
+      }
+    },
+    {
+      "path": "tests/test_research_core.py",
+      "git_blob_sha": "94c81e46519c4225e4d19cbd0bbfa0f8960a7a5d",
+      "lines": 50,
+      "definitions": 9,
+      "review_cues": {}
+    }
+  ]
+}
