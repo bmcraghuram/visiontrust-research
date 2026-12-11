@@ -5,7 +5,7 @@ VisionTrust investigates whether pretrained visual representations can reduce th
 
 The study began with a ResNet18 U-Net baseline, expanded to matched foundation-model experiments, and then examined the effect of feature fusion, boundary supervision, augmentation and consistency training. The final comparison separates the composite SARA method from a matched augmentation control.
 
-[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Manuscript](research/manuscript.md) · [Results](research/RESULTS.md) · [Reproducibility](research/REPRODUCIBILITY.md) · [Repository map](REPOSITORY_MAP.md)
+[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed notebook](RESEARCH_WALKTHROUGH_EXECUTED.ipynb) · [Execution receipt](RESEARCH_EXECUTION_RECEIPT.json) · [Manuscript](research/manuscript.md) · [Results](research/RESULTS.md) · [Reproducibility](research/REPRODUCIBILITY.md) · [Repository map](REPOSITORY_MAP.md)
 
 ![Label efficiency across pretrained encoders](research/figures/label_efficiency.svg)
 

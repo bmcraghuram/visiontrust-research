@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "commit": "80b2456bf812db804fac1a81bd87a14904b6fb81",
+  "python": "3.12.9",
+  "kernel": "research-audit",
+  "packages": {
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.19.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_notebook_sha256": "4169c8b8ca5badf9223efbf1d7a74610efe19c759ef744bae4e4f4d6b9fc99cd",
+  "source_audit": {
+    "tracked_files": 99,
+    "python_files": [
+      {
+        "path": "app/evidence_dashboard.py",
+        "sha256": "a17caecc28aa0b178d2833a342ec8861b6910cd8799421d14e07217202956026",
+        "lines": 77,
+        "definitions": 6
+      },
+      {
+        "path": "scripts/audit_frozen_counts.py",
+        "sha256": "46fab43930afb874de3c5af43ab969e680795cb6ac53c1b3d0a92b6f405e945f",
+        "lines": 57,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/audit_research.py",
+        "sha256": "62d3e25930c8a73579ca0d36ca683c2364b19be7589f8afc7173887ee88726e3",
+        "lines": 143,
+        "definitions": 4
+      },
+      {
+        "path": "scripts/check_artifacts.py",
+        "sha256": "63d6b9073d1c7470e7945f7503f5166e57d1052377c880fd60887f4d1f9a5c63",
+        "lines": 38,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/record_smoke.py",
+        "sha256": "f2c6b62e5842ac44c26f1da0c9997640c81d3adb9a16748ca9b85620f3890370",
+        "lines": 38,
+        "definitions": 1
+      },
+      {
+        "path": "scripts/validate_setup.py",
+        "sha256": "f0eb7bdbda91b5324ec1bcb8582626ed745b90b71eabe67725172bfa088729c4",
+        "lines": 37,
+        "definitions": 1
+      },
+      {
+        "path": "src/visiontrust/__init__.py",
+        "sha256": "5d7212941262117e80b615d25036da194d4d69130bbb96a8a6f095f052e926fe",
+        "lines": 3,
+        "definitions": 0
+      },
+      {
+        "path": "src/visiontrust/__main__.py",
+        "sha256": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+        "lines": 3,
+        "definitions": 0
+      },
+      {
+        "path": "src/visiontrust/cli.py",
+        "sha256": "5d7abd3c14648ddcc6687aecabef2f650504064222dc013fa4878cf375290c8f",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "src/visiontrust/colab_minimal.py",
+        "sha256": "c10fded08c3111f84bd99c01da7f97c801f3fd14c77351c0f8ef53b0fba9c9e4",
+        "lines": 330,
+        "definitions": 19
+      },
+      {
+        "path": "src/visiontrust/config.py",
+        "sha256": "511bf2e17a6d65154906361ed2fde98f0043fc8fb33fbd7ee6bc035bfd5fc416",
+        "lines": 33,
+        "definitions": 2
+      },
+      {
+        "path": "src/visiontrust/data.py",
+        "sha256": "2cddb00cebfa70fd347d89006303785c2908851c3535f76109a5cb1167df338e",
+        "lines": 177,
+        "definitions": 8
+      },
+      {
+        "path": "src/visiontrust/device.py",
+        "sha256": "b9f8497584a6a651f3f2b8096b8761cdb435a58767bc07798315c62f91eae5fe",
+        "lines": 48,
+        "definitions": 3
+      },
+      {
+        "path": "src/visiontrust/experiments.py",
+        "sha256": "6c0e5fb902e7a935cac9a607e631638ad0a3310f93b63b24ef499f52e0e91c8a",
+        "lines": 120,
+        "definitions": 10
+      },
+      {
+        "path": "src/visiontrust/io.py",
+        "sha256": "4ce416937d6bd692ebab234f4083510434368e1689db17910cccec4b3a21a02b",
+        "lines": 33,
+        "definitions": 3
+      },
+      {
+        "path": "src/visiontrust/research_core.py",
+        "sha256": "9775188020a540a06336116490099a8a9d744b8b457ba9cc6114bf81f6a4e582",
+        "lines": 101,
+        "definitions": 16
+      },
+      {
+        "path": "src/visiontrust/smoke.py",
+        "sha256": "f7da162b5a70dc5e6fb0ead18a1d849985b46d053787a4b1da99b33940993f57",
+        "lines": 44,
+        "definitions": 1
+      },
+      {
+        "path": "tests/test_colab_minimal.py",
+        "sha256": "84f24b079d90a560dc199905915c0a541a6102a66556aa5b3e0e28b87ba2b993",
+        "lines": 79,
+        "definitions": 10
+      },
+      {
+        "path": "tests/test_evidence_dashboard.py",
+        "sha256": "058474716d85244bb4e5a9245c303066b00cca33c847b7aed30be5da73fde475",
+        "lines": 28,
+        "definitions": 6
+      },
+      {
+        "path": "tests/test_infrastructure.py",
+        "sha256": "29f428e80944e5a73a1b10008a91e0fa6f17b429dd2a54aac295adc638a82482",
+        "lines": 243,
+        "definitions": 28
+      },
+      {
+        "path": "tests/test_research_core.py",
+        "sha256": "bb3acf11f9bb9faa2e9a208156536da56c59ee8d5c8089d9e4ac31841efd9510",
+        "lines": 49,
+        "definitions": 9
+      }
+    ],
+    "notebooks": [
+      {
+        "path": "RESEARCH_WALKTHROUGH.ipynb",
+        "sha256": "4169c8b8ca5badf9223efbf1d7a74610efe19c759ef744bae4e4f4d6b9fc99cd",
+        "cells": 22,
+        "code_cells": 10,
+        "compiled_cells": 10
+      },
+      {
+        "path": "notebooks/01_colab_pipeline.ipynb",
+        "sha256": "77d4a4abc0a494908b298ee18a4e83e7cc9adf90f2c42476c42aa4bfdb79104f",
+        "cells": 12,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "notebooks/VisionTrust_01_Baseline_Colab.ipynb",
+        "sha256": "375f95b8232c9c89aa4f7a10de8b6e93f482defbd6cd5271e703ec76e2e0bb57",
+        "cells": 11,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "notebooks/VisionTrust_02_Foundation_Benchmark.ipynb",
+        "sha256": "847952d5405a26ce87712fecfc6b016e7f82cdffbc9a0361ca121d31b54f1c14",
+        "cells": 9,
+        "code_cells": 6,
+        "compiled_cells": 6
+      },
+      {
+        "path": "notebooks/VisionTrust_Advanced_Research_Pipeline.ipynb",
+        "sha256": "6cca6fa6d43cc6e58b293621cf31a83560c31ccf23ec9fc9cf4c906161a43a5b",
+        "cells": 9,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "notebooks/VisionTrust_External_Validation.ipynb",
+        "sha256": "a04cecbf1af9731ef9fa3f5bb3df296ed94b226390da7c9607f443f0a9261253",
+        "cells": 5,
+        "code_cells": 4,
+        "compiled_cells": 4
+      },
+      {
+        "path": "notebooks/VisionTrust_Final_Consolidated.ipynb",
+        "sha256": "a9be720f5eaf802d2abe23ba571b1f4bea005cb1292a5bfb18f399a52f65ee74",
+        "cells": 9,
+        "code_cells": 8,
+        "compiled_cells": 8
+      },
+      {
+        "path": "notebooks/VisionTrust_GPU_Research_Pipeline.ipynb",
+        "sha256": "06cc8aaad587756d680c4b5aea4d8ff36f5bb6204fbdb35316947d0a2a523709",
+        "cells": 16,
+        "code_cells": 9,
+        "compiled_cells": 9
+      },
+      {
+        "path": "notebooks/VisionTrust_Master_Research_Pipeline.ipynb",
+        "sha256": "963f106235338738bc8452b01e8162923345058244c5f46a37854a0743a301f8",
+        "cells": 20,
+        "code_cells": 13,
+        "compiled_cells": 13
+      }
+    ],
+    "issues": [],
+    "scope": "Parse and compile all tracked Python modules and IPython-transformed code cells; not a semantic, security or training audit. Magic bodies may be opaque to the compiler."
+  },
+  "scope": "Fresh evidence-walkthrough execution only; no new training, independent inference or external validation.",
+  "notebook_execution": {
+    "status": "passed",
+    "code_cells": 10,
+    "executed_cells": 10,
+    "outputs": 22,
+    "image_outputs": 2,
+    "sha256": "3e2f2ef90d69cebf55a093e92d64417bc9844adf1965687d859f3684271aec0b"
+  },
+  "tracked_files_unchanged": true,
+  "seconds": 11.547,
+  "status": "passed"
+}
