@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "scope": "Independent arithmetic and consistency reanalysis of committed numerical evidence using JavaScript; no model training, raw-source inference, Python notebook execution, or third-party replication is claimed. All rows of the listed text evidence were read; no restricted record-level content is reproduced in this receipt.",
+  "source_blobs": {
+    "research/evidence/voc_followup_per_image.csv": {
+      "git_blob_sha": "c431b29169d5aaa07b5eac8965ed51e5ea7d0e3a",
+      "rows": 6561
+    },
+    "research/evidence/voc_budget_summary.csv": {
+      "git_blob_sha": "0b87476dc9990506fd5f35788164f05f793c9930",
+      "rows": 9
+    }
+  },
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Pixel-count IoU and Dice",
+      "passed": true,
+      "details": {
+        "rows": 6561,
+        "unique_images": 243,
+        "group_count": 9,
+        "summary_rows": 9,
+        "max_iou_discrepancy": 2.9798088552190904e-8,
+        "max_dice_discrepancy": 2.9800325318518617e-8,
+        "max_group_summary_discrepancy": 0
+      }
+    },
+    {
+      "name": "Group means against archived summary",
+      "passed": true,
+      "details": {
+        "compared": 36,
+        "max_error": 0
+      }
+    },
+    {
+      "name": "Unique image-budget-mode-seed-kind rows",
+      "passed": true,
+      "details": 6561
+    }
+  ],
+  "results": {
+    "rows": 6561,
+    "unique_images": 243,
+    "group_count": 9,
+    "summary_rows": 9,
+    "max_iou_discrepancy": 2.9798088552190904e-8,
+    "max_dice_discrepancy": 2.9800325318518617e-8,
+    "max_group_summary_discrepancy": 0
+  }
+}
